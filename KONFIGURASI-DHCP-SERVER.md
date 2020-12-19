@@ -62,7 +62,7 @@ Lalu, kita sesuaikan lagi IP Addressnya
 Cari > "A slightly different configuration for an internal subnet" pada dhcpd.conf lalu ubah subnet, range, option domain-name-server, option routers dan option broadcast-address
 Hilangkan tanda “#” pada awal baris dari mulai subnet sampai tutup kurung
 
-Disini saya menggunakan IP class c dengan prefix /24, berikut contohnya seperti dibawah ini : 
+Disini saya menggunakan IP class c dengan prefix /24, berikut contohnya seperti gambar dibawah ini : 
 
 ![https://1.bp.blogspot.com/-PxeStAZ8cEk/X94Q0ngeP_I/AAAAAAAABSs/yI620HCGm3kVl25DxjB9yl5k4LeIVctAwCLcBGAsYHQ/s600/Screenshot_60.png](https://1.bp.blogspot.com/-PxeStAZ8cEk/X94Q0ngeP_I/AAAAAAAABSs/yI620HCGm3kVl25DxjB9yl5k4LeIVctAwCLcBGAsYHQ/s600/Screenshot_60.png)
 
@@ -75,7 +75,7 @@ Disini saya menggunakan IP class c dengan prefix /24, berikut contohnya seperti 
 
 Cari > "interfacesv4" ubah menjadi "enp0s3"
 Hilangkan tanda “#” pada awal baris tersebut
-.Dan tambahkan tanda "#" pada "interfacesv6"
+. Dan tambahkan tanda "#" pada "interfacesv6"
 
 ![https://1.bp.blogspot.com/-AScm42wOBjo/X94Qz1AU5EI/AAAAAAAABSg/KxnZl9vcwksnmsmswARRFQ1LbIDugPspwCLcBGAsYHQ/s636/Screenshot_51.png](https://1.bp.blogspot.com/-AScm42wOBjo/X94Qz1AU5EI/AAAAAAAABSg/KxnZl9vcwksnmsmswARRFQ1LbIDugPspwCLcBGAsYHQ/s636/Screenshot_51.png)
 
