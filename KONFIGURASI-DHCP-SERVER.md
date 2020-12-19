@@ -24,7 +24,7 @@ Langkah-langkah :
  
 ![https://1.bp.blogspot.com/-V0KLICU6rJs/X94ZRgKhWLI/AAAAAAAABU4/v796rVpx2VYuQrr3qcjSszXpgI7bigRQQCLcBGAsYHQ/s957/Screenshot_17.png](https://1.bp.blogspot.com/-V0KLICU6rJs/X94ZRgKhWLI/AAAAAAAABU4/v796rVpx2VYuQrr3qcjSszXpgI7bigRQQCLcBGAsYHQ/s957/Screenshot_17.png)
 
-2. Perintah : nano /etc/apt/sources.list untuk memasukkan repository dan hilangkan tanda "#" yang sudah digaris merahi seperti gambar dibawah ini :
+2. Perintah : nano /etc/apt/sources.list untuk memasukkan repository dan tambahkan tanda "#" yang sudah digaris merahi seperti gambar dibawah ini :
 
 ![https://1.bp.blogspot.com/-5dXKeqByppI/X94gZfJh_gI/AAAAAAAABVI/91cJIKKvF0wOUxJx3OM9hNCT1bEkQ0XFwCLcBGAsYHQ/s801/Screenshot_18.png](https://1.bp.blogspot.com/-5dXKeqByppI/X94gZfJh_gI/AAAAAAAABVI/91cJIKKvF0wOUxJx3OM9hNCT1bEkQ0XFwCLcBGAsYHQ/s801/Screenshot_18.png)
 
