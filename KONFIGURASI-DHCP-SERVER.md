@@ -20,14 +20,15 @@ Fungsi DHCP (Dynamic Host Configuration Protocol) adalah untuk mendistribusikan 
 
 Langkah-langkah :
 
-
-
+1. Pertama, setting terlerbih dahulu networknya menjadi "Bridged dan internal"
+ 
+![https://1.bp.blogspot.com/-V0KLICU6rJs/X94ZRgKhWLI/AAAAAAAABU4/v796rVpx2VYuQrr3qcjSszXpgI7bigRQQCLcBGAsYHQ/s957/Screenshot_17.png](https://1.bp.blogspot.com/-V0KLICU6rJs/X94ZRgKhWLI/AAAAAAAABU4/v796rVpx2VYuQrr3qcjSszXpgI7bigRQQCLcBGAsYHQ/s957/Screenshot_17.png)
 
 
 
 2. Perintah : apt install isc-dhcp-server untuk menginstall DHCP server 
 
-
+![https://lh3.googleusercontent.com/-E7h66jN9rjg/X94YFQ_fQnI/AAAAAAAABUs/HZxOPR7GehwSOYkM3Bb2NFjLFK5PSNBqwCLcBGAsYHQ/image.png](https://lh3.googleusercontent.com/-E7h66jN9rjg/X94YFQ_fQnI/AAAAAAAABUs/HZxOPR7GehwSOYkM3Bb2NFjLFK5PSNBqwCLcBGAsYHQ/image.png)
 
 
 3. Perintah : nano /etc/hosts untuk menggantikan hostname lama dengan hostname yang baru.
