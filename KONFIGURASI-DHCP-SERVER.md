@@ -24,20 +24,29 @@ Langkah-langkah :
  
 ![https://1.bp.blogspot.com/-V0KLICU6rJs/X94ZRgKhWLI/AAAAAAAABU4/v796rVpx2VYuQrr3qcjSszXpgI7bigRQQCLcBGAsYHQ/s957/Screenshot_17.png](https://1.bp.blogspot.com/-V0KLICU6rJs/X94ZRgKhWLI/AAAAAAAABU4/v796rVpx2VYuQrr3qcjSszXpgI7bigRQQCLcBGAsYHQ/s957/Screenshot_17.png)
 
+2. Perintah : nano /etc/apt/sources.list untuk memasukkan repository dan hilangkan tanda "#" yang sudah digaris merahi seperti gambar dibawah ini :
 
+![https://1.bp.blogspot.com/-5dXKeqByppI/X94gZfJh_gI/AAAAAAAABVI/91cJIKKvF0wOUxJx3OM9hNCT1bEkQ0XFwCLcBGAsYHQ/s801/Screenshot_18.png](https://1.bp.blogspot.com/-5dXKeqByppI/X94gZfJh_gI/AAAAAAAABVI/91cJIKKvF0wOUxJx3OM9hNCT1bEkQ0XFwCLcBGAsYHQ/s801/Screenshot_18.png)
 
-2. Perintah : apt install isc-dhcp-server untuk menginstall DHCP server 
+3. Perintah : apt-get update untuk mengunduh paket dari repositorynya
+
+![https://1.bp.blogspot.com/-S_j3u7dGy3w/X94gaRXbKQI/AAAAAAAABVQ/O_mFubDh5RchgdL55doeZpJjKUtjIGSeACLcBGAsYHQ/s802/Screenshot_20.png](https://1.bp.blogspot.com/-S_j3u7dGy3w/X94gaRXbKQI/AAAAAAAABVQ/O_mFubDh5RchgdL55doeZpJjKUtjIGSeACLcBGAsYHQ/s802/Screenshot_20.png)
+
+4. Perintah : apt install isc-dhcp-server untuk menginstall DHCP server 
 
 ![https://lh3.googleusercontent.com/-E7h66jN9rjg/X94YFQ_fQnI/AAAAAAAABUs/HZxOPR7GehwSOYkM3Bb2NFjLFK5PSNBqwCLcBGAsYHQ/image.png](https://lh3.googleusercontent.com/-E7h66jN9rjg/X94YFQ_fQnI/AAAAAAAABUs/HZxOPR7GehwSOYkM3Bb2NFjLFK5PSNBqwCLcBGAsYHQ/image.png)
 
+5. Lalu disable kan bridge adapternya, sehingga yang digunakan hanya "Internal network" saja
 
-3. Perintah : nano /etc/hosts untuk menggantikan hostname lama dengan hostname yang baru.
+![https://1.bp.blogspot.com/-6jp1yhy5RQE/X94jTLelaII/AAAAAAAABV0/0Hyq0vzOLFsI2CcD2B0IHqdny-VkRigBgCLcBGAsYHQ/s860/Screenshot_24.png](https://1.bp.blogspot.com/-6jp1yhy5RQE/X94jTLelaII/AAAAAAAABV0/0Hyq0vzOLFsI2CcD2B0IHqdny-VkRigBgCLcBGAsYHQ/s860/Screenshot_24.png)
+
+6. Perintah : nano /etc/hosts untuk menggantikan hostname lama dengan hostname yang baru.
 
 Disini kita ganti hostnamenya dan ganti IP Address yang sesuai pada PC/Laptop kalian
 
-![https://1.bp.blogspot.com/-h7JVAW-NMT0/X94QyaCxPnI/AAAAAAAABSM/5uq4tpSBYSw8zSxn0WfDcbj0ZbcrjgtSgCLcBGAsYHQ/s567/Screenshot_40.png](https://1.bp.blogspot.com/-h7JVAW-NMT0/X94QyaCxPnI/AAAAAAAABSM/5uq4tpSBYSw8zSxn0WfDcbj0ZbcrjgtSgCLcBGAsYHQ/s567/Screenshot_40.png)
+![https://1.bp.blogspot.com/-9pjhCE7Be3E/X94gazXYyCI/AAAAAAAABVU/wbHcgreiG8wdsGp--ntt8kNh9zFVL6VdACLcBGAsYHQ/s506/Screenshot_21.png](https://1.bp.blogspot.com/-9pjhCE7Be3E/X94gazXYyCI/AAAAAAAABVU/wbHcgreiG8wdsGp--ntt8kNh9zFVL6VdACLcBGAsYHQ/s506/Screenshot_21.png)
 
-4. Perintah : nano /etc/resolv.conf untuk membuat dns server
+7. Perintah : nano /etc/resolv.conf untuk membuat dns server
 
 Lalu, kita sesuaikan lagi IP Addressnya
 
@@ -48,7 +57,7 @@ Lalu, kita sesuaikan lagi IP Addressnya
 
 
 
- 6. Perintah : nano /etc/dhcp/dhcpd.conf untuk pemberian alamat IP Address yang akan dibagikan kepada client
+8. Perintah : nano /etc/dhcp/dhcpd.conf untuk pemberian alamat IP Address yang akan dibagikan kepada client
 
 Cari > "A slightly different configuration for an internal subnet" pada dhcpd.conf lalu ubah subnet, range, option domain-name-server, option routers dan option broadcast-address
 Hilangkan tanda “#” pada awal baris dari mulai subnet sampai tutup kurung
@@ -60,7 +69,7 @@ Hilangkan tanda “#” pada awal baris dari mulai subnet sampai tutup kurung
 
 
 
-7. Perintah : nano /etc/default/isc-dhcp-server untuk memasukkan nama interface yang dijadikan sebagai dhcp server
+9. Perintah : nano /etc/default/isc-dhcp-server untuk memasukkan nama interface yang dijadikan sebagai dhcp server
 
 Cari > "interfacesv4" ubah menjadi "enp0s3"
 Hilangkan tanda “#” pada awal baris tersebut
@@ -69,18 +78,18 @@ Dan tambahkan tanda "#" pada "interfacesv6"
 ![https://1.bp.blogspot.com/-AScm42wOBjo/X94Qz1AU5EI/AAAAAAAABSg/KxnZl9vcwksnmsmswARRFQ1LbIDugPspwCLcBGAsYHQ/s636/Screenshot_51.png](https://1.bp.blogspot.com/-AScm42wOBjo/X94Qz1AU5EI/AAAAAAAABSg/KxnZl9vcwksnmsmswARRFQ1LbIDugPspwCLcBGAsYHQ/s636/Screenshot_51.png)
 
 
-8.  Perintah : nano /etc/network/interfaces 
+10.  Perintah : nano /etc/network/interfaces 
 
 Kita ubah IP Address, gateway dan dns-name servers sesuai PC/Laptop kalian
 
+![https://1.bp.blogspot.com/-nv2ey_9kato/X94gbOhffCI/AAAAAAAABVc/UCXXejMFZoYmU0vGKsSffEM_ZoYRBZvXgCLcBGAsYHQ/s676/Screenshot_23.png](https://1.bp.blogspot.com/-nv2ey_9kato/X94gbOhffCI/AAAAAAAABVc/UCXXejMFZoYmU0vGKsSffEM_ZoYRBZvXgCLcBGAsYHQ/s676/Screenshot_23.png)
 
-
-9. Perintah : /etc/init.d/networking restart untuk merestart konfigurasi dhcp server
+11. Perintah : /etc/init.d/networking restart untuk merestart konfigurasi dhcp server
 
 ![https://1.bp.blogspot.com/-tsP1Xu4nj6s/X94Qxtxi2PI/AAAAAAAABSA/3of6r0Anfg0QaJB5RQlQWNUE39uB3Ts_wCLcBGAsYHQ/s666/Screenshot_3.png](https://1.bp.blogspot.com/-tsP1Xu4nj6s/X94Qxtxi2PI/AAAAAAAABSA/3of6r0Anfg0QaJB5RQlQWNUE39uB3Ts_wCLcBGAsYHQ/s666/Screenshot_3.png)
 
 
-10. Untuk Pengujian Network yang digunakan yaitu "Internal Network", lalu cek pengujian dengan cara, pergi ke setting network dan bisa dilihat hasilnya IP DHCP telah diterima client
+12. Untuk Pengujian Network yang digunakan yaitu "Internal Network", lalu cek pengujian dengan cara, pergi ke setting network dan bisa dilihat hasilnya IP DHCP telah diterima client
 
 ![https://1.bp.blogspot.com/-65wAxqFbuZ8/X94Q0yPEP-I/AAAAAAAABSw/-iqjTOB3zDM71WNDYin1ne_tIsLNuCStwCLcBGAsYHQ/s461/Screenshot_63.png](https://1.bp.blogspot.com/-65wAxqFbuZ8/X94Q0yPEP-I/AAAAAAAABSw/-iqjTOB3zDM71WNDYin1ne_tIsLNuCStwCLcBGAsYHQ/s461/Screenshot_63.png)
 
