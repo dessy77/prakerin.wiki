@@ -32,11 +32,11 @@
 
 ![https://1.bp.blogspot.com/-oWiZMQNPVXk/X-9AhyzW1DI/AAAAAAAABXQ/Q20tEr9rKCYWRtaN3kQWBmAdGf3d8t81wCLcBGAsYHQ/s472/Screenshot_9.png](https://1.bp.blogspot.com/-oWiZMQNPVXk/X-9AhyzW1DI/AAAAAAAABXQ/Q20tEr9rKCYWRtaN3kQWBmAdGf3d8t81wCLcBGAsYHQ/s472/Screenshot_9.png)
 
-8. Lalu masukkan perintah : **less 000-default.conf** untuk menampilkan konten file atau output dari suatu perintah dalam halaman 000-default.conf
+8. Lalu masukkan perintah : **less 000-default.conf** untuk menampilkan file dari suatu perintah dalam halaman 000-default.conf
 
 ![https://1.bp.blogspot.com/-g85imnK4Wjw/X-9Adi9JZqI/AAAAAAAABWU/d1mWRaASQiEFMr_UJEi9VjjS4DOKVYY9ACLcBGAsYHQ/s664/Screenshot_10.png](https://1.bp.blogspot.com/-g85imnK4Wjw/X-9Adi9JZqI/AAAAAAAABWU/d1mWRaASQiEFMr_UJEi9VjjS4DOKVYY9ACLcBGAsYHQ/s664/Screenshot_10.png)
 
-9. Dan masukkan perintah : **less default-ssl.conf** untuk menampilkan konten file atau output dari suatu perintah dalam halaman default-ssl.conf
+9. Dan masukkan perintah : **less default-ssl.conf** untuk menampilkan file dari suatu perintah dalam halaman default-ssl.conf
 
 ![https://1.bp.blogspot.com/-Z1_v7WQgiIw/X-9AeqMulyI/AAAAAAAABWg/OF-Z9w_9bkIOYTEtDK-4t6t0RCy8lAJnQCLcBGAsYHQ/s557/Screenshot_13.png](https://1.bp.blogspot.com/-Z1_v7WQgiIw/X-9AeqMulyI/AAAAAAAABWg/OF-Z9w_9bkIOYTEtDK-4t6t0RCy8lAJnQCLcBGAsYHQ/s557/Screenshot_13.png)
 
