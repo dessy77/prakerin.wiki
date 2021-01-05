@@ -1,4 +1,8 @@
+Apa itu apache?
 
+Server HTTP Apache atau Server Web/WWW Apache adalah server web yang dapat dijalankan di banyak sistem operasi yang berguna untuk melayani dan memfungsikan situs web. Protokol yang digunakan untuk melayani fasilitas web/www ini menggunakan HTTP.
+
+Langkah-langkah :
 
 1. Login debian terlebih dahulu
 
