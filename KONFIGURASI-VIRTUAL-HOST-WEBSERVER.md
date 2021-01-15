@@ -6,7 +6,7 @@ Berikut langkah-langkah konfigurasi virtual host pada debian :
 
 ![https://1.bp.blogspot.com/-fFxUr67PRTA/X_f_Ba9qvII/AAAAAAAABfM/1kHQLONH2tMarvs_lm1QDfFKkjvFNKM_ACLcBGAsYHQ/s931/Screenshot_1.png](https://1.bp.blogspot.com/-fFxUr67PRTA/X_f_Ba9qvII/AAAAAAAABfM/1kHQLONH2tMarvs_lm1QDfFKkjvFNKM_ACLcBGAsYHQ/s931/Screenshot_1.png)
 
-2. kemudian login pada debian 
+2. Kemudian login pada debian 
 
 ![https://1.bp.blogspot.com/-29NM5qzwJWo/X_f8v07di8I/AAAAAAAABdE/8mtj7D8bu3MB4wEYFNmLxomvRWWpYVoYACLcBGAsYHQ/s588/Screenshot_2.png](https://1.bp.blogspot.com/-29NM5qzwJWo/X_f8v07di8I/AAAAAAAABdE/8mtj7D8bu3MB4wEYFNmLxomvRWWpYVoYACLcBGAsYHQ/s588/Screenshot_2.png)
 
@@ -36,7 +36,7 @@ Berikut langkah-langkah konfigurasi virtual host pada debian :
 ![https://1.bp.blogspot.com/-sgfZj0wH2-E/X_f8sNuvlWI/AAAAAAAABcg/MbmFPz_KIa09xTdhd2S7EvKEb6tQ676fwCLcBGAsYHQ/s603/Screenshot_10.png](https://1.bp.blogspot.com/-sgfZj0wH2-E/X_f8sNuvlWI/AAAAAAAABcg/MbmFPz_KIa09xTdhd2S7EvKEb6tQ676fwCLcBGAsYHQ/s603/Screenshot_10.png)
 ![https://1.bp.blogspot.com/-E57WQWzXoqk/X_f8sGdsgUI/AAAAAAAABcY/79IGQQtcx0M29Cy_A8T8tqd3NVgGwue1gCLcBGAsYHQ/s613/Screenshot_11.png](https://1.bp.blogspot.com/-E57WQWzXoqk/X_f8sGdsgUI/AAAAAAAABcY/79IGQQtcx0M29Cy_A8T8tqd3NVgGwue1gCLcBGAsYHQ/s613/Screenshot_11.png)
 
-9. Lalu masukkan perintah **nano (nama file).conf** untuk mengedit file yang ada di direktori
+9. Lalu masukkan perintah **nano (nama file).conf** tambahkan ip address dan ubah html menjadi nama kalian, seperti gambar dibawah ini : 
 
 ![https://1.bp.blogspot.com/-MRG4JYpv90c/X_f8tFA8wWI/AAAAAAAABck/7oJ_h9kgHNE9qN8IrPDPDKan-4SJWCrFQCLcBGAsYHQ/s800/Screenshot_12.png](https://1.bp.blogspot.com/-MRG4JYpv90c/X_f8tFA8wWI/AAAAAAAABck/7oJ_h9kgHNE9qN8IrPDPDKan-4SJWCrFQCLcBGAsYHQ/s800/Screenshot_12.png)
 
@@ -88,7 +88,7 @@ Berikut langkah-langkah konfigurasi virtual host pada debian :
 
 ![https://1.bp.blogspot.com/-_EGA33kUp48/X_f8x2WnaWI/AAAAAAAABdo/Gx-MOVJNjyk1Lpnpd3SLTOgkKjgC67cxQCLcBGAsYHQ/s468/Screenshot_28.png](https://1.bp.blogspot.com/-_EGA33kUp48/X_f8x2WnaWI/AAAAAAAABdo/Gx-MOVJNjyk1Lpnpd3SLTOgkKjgC67cxQCLcBGAsYHQ/s468/Screenshot_28.png)
 
-22. Lalu masukkan perintah **nano (nama file).txt** untuk mengedit teks
+22. Lalu masukkan perintah **nano (nama file).conf** tambahkan ip address dan tambahkan 8001 dan ubah html menjadi nama kalian, seperti gambar dibawah ini : 
 
 ![https://1.bp.blogspot.com/-ExmvNKzCADI/X_f8x0mZdeI/AAAAAAAABds/CSiNexOFRCwcBYnP8W34ZMsgrSHZbSEZACLcBGAsYHQ/s494/Screenshot_29.png](https://1.bp.blogspot.com/-ExmvNKzCADI/X_f8x0mZdeI/AAAAAAAABds/CSiNexOFRCwcBYnP8W34ZMsgrSHZbSEZACLcBGAsYHQ/s494/Screenshot_29.png)
 ![https://1.bp.blogspot.com/-UCV917Cj4-k/X_f8yYmscAI/AAAAAAAABd0/Jin1ftKqpvIrai0_5NawMNzLIt5U7f2TgCLcBGAsYHQ/s500/Screenshot_30.png](https://1.bp.blogspot.com/-UCV917Cj4-k/X_f8yYmscAI/AAAAAAAABd0/Jin1ftKqpvIrai0_5NawMNzLIt5U7f2TgCLcBGAsYHQ/s500/Screenshot_30.png)
@@ -96,6 +96,10 @@ Berikut langkah-langkah konfigurasi virtual host pada debian :
 23. Lalu masukkan perintah **a2ensite (nama file).conf**  untuk mengaktifkan virtual host
 
 ![https://1.bp.blogspot.com/-rr6KDqNIPUM/X_f8yt2HnZI/AAAAAAAABd4/Rpm4yP5sF1ECaV1tbOuQTKPQpDGvb2SBACLcBGAsYHQ/s524/Screenshot_31.png](https://1.bp.blogspot.com/-rr6KDqNIPUM/X_f8yt2HnZI/AAAAAAAABd4/Rpm4yP5sF1ECaV1tbOuQTKPQpDGvb2SBACLcBGAsYHQ/s524/Screenshot_31.png)
+
+                                               Lalu aktifkan dengan perintah systemctl reload apache2
+
+![https://1.bp.blogspot.com/-jsTwndIVh20/YAE96FIKyKI/AAAAAAAABow/fleDP44HeGcpAOTdlVLPbGrC8gnqVEjsgCLcBGAsYHQ/s535/Screenshot_23.png](https://1.bp.blogspot.com/-jsTwndIVh20/YAE96FIKyKI/AAAAAAAABow/fleDP44HeGcpAOTdlVLPbGrC8gnqVEjsgCLcBGAsYHQ/s535/Screenshot_23.png)
 
 24. Kemudian bukalah browser dan masukkan ip nya, lalu masuk ke file yang sudah dibuat
 
