@@ -1,4 +1,8 @@
-Subnetting adalah proses untuk memecahkan atau membagi sebuat network menjadi beberapa network yang lebih kecil. Subnetting hanya dapat dilakukan pada IP Address kelas A, kelas B an kelas C saja. Dan dengan teknik subnetting, maka suatu network dapat menciptakan beberapa network tambahan, tetapi hal itu sayangnya bisa mengurangi jumlah maksimum host yang ada dalam setiap network tersebut.
+Assalammualaikum warrahmatullahi wabarakatuh
+
+𝓗𝓪𝓲! 𝓷𝓪𝓶𝓪 𝓼𝓪𝔂𝓪 𝓓𝓮𝓼𝓼𝔂 , pada kesempatan kali ini saya akan menuliskan cara menentukan subnetting
+
+Sebelumnya apakah anda tau apa itu Subnetting? Subnetting adalah proses untuk memecahkan atau membagi sebuat network menjadi beberapa network yang lebih kecil. Subnetting hanya dapat dilakukan pada IP Address kelas A, kelas B an kelas C saja. Dan dengan teknik subnetting, maka suatu network dapat menciptakan beberapa network tambahan, tetapi hal itu sayangnya bisa mengurangi jumlah maksimum host yang ada dalam setiap network tersebut.
 
 
 Rumus menghitung jumlah IP Address/host seluruhnya 
