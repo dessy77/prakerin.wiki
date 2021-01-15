@@ -54,11 +54,11 @@ Berikut langkah-langkah konfigurasi virtual host pada debian :
 
 13. Lalu masukkan perintah **touch (nama file).txt** untuk membuat file kosong
 
-![https://1.bp.blogspot.com/-hUEcmpX9AHM/X_f8u5b6k1I/AAAAAAAABc8/Gb2ayrnG-44aeU-4caK8V-unOkH2kRE-ACLcBGAsYHQ/s800/Screenshot_18.png](https://1.bp.blogspot.com/-hUEcmpX9AHM/X_f8u5b6k1I/AAAAAAAABc8/Gb2ayrnG-44aeU-4caK8V-unOkH2kRE-ACLcBGAsYHQ/s800/Screenshot_18.png)
+![https://1.bp.blogspot.com/-khSt9eu1TdE/YAE-2clBqoI/AAAAAAAABo4/kR7y4wfMAMwBE2CWwItQT0SyNmFQ7MCAgCLcBGAsYHQ/s406/Screenshot_17.png](https://1.bp.blogspot.com/-khSt9eu1TdE/YAE-2clBqoI/AAAAAAAABo4/kR7y4wfMAMwBE2CWwItQT0SyNmFQ7MCAgCLcBGAsYHQ/s406/Screenshot_17.png)
 
 14. Lalu masukkan perintah **nano (namafile).txt** untuk mengedit teks
 
-![https://1.bp.blogspot.com/-Y7mpzncRKAg/X_f8vS09O3I/AAAAAAAABdA/gVTOvGtcjVQtHPW8xYkKnpmm78HgJezxACLcBGAsYHQ/s402/Screenshot_19.png](https://1.bp.blogspot.com/-Y7mpzncRKAg/X_f8vS09O3I/AAAAAAAABdA/gVTOvGtcjVQtHPW8xYkKnpmm78HgJezxACLcBGAsYHQ/s402/Screenshot_19.png)
+![https://1.bp.blogspot.com/-89lJqOU1loQ/YAE_RtYOi8I/AAAAAAAABpE/sA9r-DKO3lQ_t0vGND09gH7ev-J3ZwD1QCLcBGAsYHQ/s800/Screenshot_18.png](https://1.bp.blogspot.com/-89lJqOU1loQ/YAE_RtYOi8I/AAAAAAAABpE/sA9r-DKO3lQ_t0vGND09gH7ev-J3ZwD1QCLcBGAsYHQ/s800/Screenshot_18.png)
 
 15. Lalu masukkan perintah **cd ..** untuk keluar dari file
 
