@@ -22,7 +22,7 @@ Langkah-langkah:
 
 ![https://1.bp.blogspot.com/-OwhZP0hCd_E/YAELmXhEIGI/AAAAAAAABho/cLJYQ4icGCAYmkWB6oSR1BGOjpiZjY4eACLcBGAsYHQ/s496/Screenshot_47.png](https://1.bp.blogspot.com/-OwhZP0hCd_E/YAELmXhEIGI/AAAAAAAABho/cLJYQ4icGCAYmkWB6oSR1BGOjpiZjY4eACLcBGAsYHQ/s496/Screenshot_47.png)
 
-6. Lalu masukkan perintah **proftpd -v **
+6. Lalu masukkan perintah **proftpd -v**
 
 ![https://1.bp.blogspot.com/-FfNq3Jw5Oy0/YAELmtsggsI/AAAAAAAABhs/Yj6CWG4FbXE1YS01lOBGsy5zSA1_zYU6ACLcBGAsYHQ/s280/Screenshot_48.png](https://1.bp.blogspot.com/-FfNq3Jw5Oy0/YAELmtsggsI/AAAAAAAABhs/Yj6CWG4FbXE1YS01lOBGsy5zSA1_zYU6ACLcBGAsYHQ/s280/Screenshot_48.png)
 
