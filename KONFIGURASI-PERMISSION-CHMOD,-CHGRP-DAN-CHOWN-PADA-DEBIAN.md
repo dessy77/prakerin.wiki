@@ -41,13 +41,15 @@ bisa dilihat permission denied karena permission untuk other hanya read dan excu
 ![https://1.bp.blogspot.com/-ovXEMm2IboU/YBIIBLGWnwI/AAAAAAAABz4/aZ8SsOFhK3cpgZ7YVXS1ZTIZd3f6JlIYQCLcBGAsYHQ/s486/Screenshot_4%2Byang%2Bbener.png](https://1.bp.blogspot.com/-ovXEMm2IboU/YBIIBLGWnwI/AAAAAAAABz4/aZ8SsOFhK3cpgZ7YVXS1ZTIZd3f6JlIYQCLcBGAsYHQ/s486/Screenshot_4%2Byang%2Bbener.png)
 
 
-5. Gunakan lagi user pertama dengan perintah **su (user)** dan **cd..** untuk keluar directory lalu berikan permission write untuk other
+5. Gunakan lagi user pertama dengan perintah **su (user)** dan **cd..** untuk keluar directory 
 
 ![https://1.bp.blogspot.com/-gFgDRt6nqNI/YBIIFgxvKPI/AAAAAAAAB0s/-BCwGftPTs41mi3Rl7LUPIEPyqNIY3SZACLcBGAsYHQ/s398/Screenshot_5%2Byang%2Bbener.png](https://1.bp.blogspot.com/-gFgDRt6nqNI/YBIIFgxvKPI/AAAAAAAAB0s/-BCwGftPTs41mi3Rl7LUPIEPyqNIY3SZACLcBGAsYHQ/s398/Screenshot_5%2Byang%2Bbener.png)
 
 lalu kita masukkan perintah **ls -lah** untuk melihat daftar direktori
 
 ![https://1.bp.blogspot.com/-t3f75ba6UDw/YBIH0g6NaCI/AAAAAAAABxw/clVFa_fIPzMauYGZB8G-Ef1PjQznEoGogCLcBGAsYHQ/s539/Screenshot_10.png](https://1.bp.blogspot.com/-t3f75ba6UDw/YBIH0g6NaCI/AAAAAAAABxw/clVFa_fIPzMauYGZB8G-Ef1PjQznEoGogCLcBGAsYHQ/s539/Screenshot_10.png)
+
+Lalu kita coba berikan permission menggunakan metode numbering
 
 **METODE NUMBERING**
 * Untuk Owner : r w - (read & write)
