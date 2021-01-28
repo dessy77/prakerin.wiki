@@ -93,9 +93,7 @@ Kita ubah IP Address, gateway dan dns-name servers sesuai PC/Laptop kalian
 
 12. Untuk Pengujian Network yang digunakan yaitu "Internal Network", lalu cek pengujian dengan cara, pergi ke setting network dan bisa dilihat hasilnya IP DHCP telah diterima client
 
-![https://1.bp.blogspot.com/-65wAxqFbuZ8/X94Q0yPEP-I/AAAAAAAABSw/-iqjTOB3zDM71WNDYin1ne_tIsLNuCStwCLcBGAsYHQ/s461/Screenshot_63.png](https://1.bp.blogspot.com/-65wAxqFbuZ8/X94Q0yPEP-I/AAAAAAAABSw/-iqjTOB3zDM71WNDYin1ne_tIsLNuCStwCLcBGAsYHQ/s461/Screenshot_63.png)
-
-
+![https://1.bp.blogspot.com/-roBuk46SBVU/YBJc94XTMQI/AAAAAAAAB24/3NdePCEwqMUxMVV7Os7M82wrl2VY7xopACLcBGAsYHQ/s604/Screenshot_39%2B%25281%2529.png](https://1.bp.blogspot.com/-roBuk46SBVU/YBJc94XTMQI/AAAAAAAAB24/3NdePCEwqMUxMVV7Os7M82wrl2VY7xopACLcBGAsYHQ/s604/Screenshot_39%2B%25281%2529.png)
 
 
 
