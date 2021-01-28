@@ -88,12 +88,13 @@ Kita ubah IP Address, gateway dan dns-name servers sesuai PC/Laptop kalian
 
 11. Perintah : /etc/init.d/networking restart untuk merestart konfigurasi dhcp server
 
-![https://1.bp.blogspot.com/-tsP1Xu4nj6s/X94Qxtxi2PI/AAAAAAAABSA/3of6r0Anfg0QaJB5RQlQWNUE39uB3Ts_wCLcBGAsYHQ/s666/Screenshot_3.png](https://1.bp.blogspot.com/-tsP1Xu4nj6s/X94Qxtxi2PI/AAAAAAAABSA/3of6r0Anfg0QaJB5RQlQWNUE39uB3Ts_wCLcBGAsYHQ/s666/Screenshot_3.png)
-
+![https://1.bp.blogspot.com/-roBuk46SBVU/YBJc94XTMQI/AAAAAAAAB24/3NdePCEwqMUxMVV7Os7M82wrl2VY7xopACLcBGAsYHQ/s604/Screenshot_39%2B%25281%2529.png](https://1.bp.blogspot.com/-roBuk46SBVU/YBJc94XTMQI/AAAAAAAAB24/3NdePCEwqMUxMVV7Os7M82wrl2VY7xopACLcBGAsYHQ/s604/Screenshot_39%2B%25281%2529.png)
 
 12. Untuk Pengujian Network yang digunakan yaitu "Internal Network", lalu cek pengujian dengan cara, pergi ke setting network dan bisa dilihat hasilnya IP DHCP telah diterima client
 
-![https://1.bp.blogspot.com/-roBuk46SBVU/YBJc94XTMQI/AAAAAAAAB24/3NdePCEwqMUxMVV7Os7M82wrl2VY7xopACLcBGAsYHQ/s604/Screenshot_39%2B%25281%2529.png](https://1.bp.blogspot.com/-roBuk46SBVU/YBJc94XTMQI/AAAAAAAAB24/3NdePCEwqMUxMVV7Os7M82wrl2VY7xopACLcBGAsYHQ/s604/Screenshot_39%2B%25281%2529.png)
+![https://1.bp.blogspot.com/-TkelLQm_N2o/YBJd-mkIu0I/AAAAAAAAB3A/WqvNXuN9eb4hBXEOw5IhkAVpe-IrG0FdACLcBGAsYHQ/s461/Screenshot_63.png](https://1.bp.blogspot.com/-TkelLQm_N2o/YBJd-mkIu0I/AAAAAAAAB3A/WqvNXuN9eb4hBXEOw5IhkAVpe-IrG0FdACLcBGAsYHQ/s461/Screenshot_63.png)
+
+
 
 
 
