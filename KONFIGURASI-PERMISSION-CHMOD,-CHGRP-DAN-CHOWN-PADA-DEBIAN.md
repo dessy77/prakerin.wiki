@@ -95,13 +95,15 @@ lalu masukkan perintah **touch (namafile).txt** untuk membuat file, masukkan per
 
 ![https://1.bp.blogspot.com/-5__nL4-a1Fk/YBIH3lKizTI/AAAAAAAAByM/FJGtJe0oxk4CLiE0oIbiG1EwhfeTnoxuwCLcBGAsYHQ/s504/Screenshot_15.png](https://1.bp.blogspot.com/-5__nL4-a1Fk/YBIH3lKizTI/AAAAAAAAByM/FJGtJe0oxk4CLiE0oIbiG1EwhfeTnoxuwCLcBGAsYHQ/s504/Screenshot_15.png)
 
-lalu kita masukkan perintah nano (namafile).txt untuk mengedit teksnya, dan bisa dilihat bahwa filenya unwritable
+lalu kita masukkan perintah **nano (namafile).txt** untuk mengedit teksnya, dan bisa dilihat bahwa filenya unwritable
 ![https://1.bp.blogspot.com/-pv9S90yJsz8/YBIH6362w-I/AAAAAAAABys/boiMNvBLAv8D7XW3Num-7CZIPgMrX8GNACLcBGAsYHQ/s935/Screenshot_22.png](https://1.bp.blogspot.com/-pv9S90yJsz8/YBIH6362w-I/AAAAAAAABys/boiMNvBLAv8D7XW3Num-7CZIPgMrX8GNACLcBGAsYHQ/s935/Screenshot_22.png)
 
 lalu kita coba masukkan teksnya
+
 ![https://1.bp.blogspot.com/-perYuz86KqE/YBIH7HA6vqI/AAAAAAAAByw/113DZQblmg8cLeS2pnhCQWrjrIHEe97GgCLcBGAsYHQ/s833/Screenshot_23.png](https://1.bp.blogspot.com/-perYuz86KqE/YBIH7HA6vqI/AAAAAAAAByw/113DZQblmg8cLeS2pnhCQWrjrIHEe97GgCLcBGAsYHQ/s833/Screenshot_23.png)
 
 lalu kita save dengan cara ctrl+x lalu pilih y dan enter
+
 ![https://1.bp.blogspot.com/-ykpoLuLPKFs/YBIH7LPjNaI/AAAAAAAABy0/-IliBErmfg8Y1YSvkoXsDma6aFkbDCTZQCLcBGAsYHQ/s588/Screenshot_24.png](https://1.bp.blogspot.com/-ykpoLuLPKFs/YBIH7LPjNaI/AAAAAAAABy0/-IliBErmfg8Y1YSvkoXsDma6aFkbDCTZQCLcBGAsYHQ/s588/Screenshot_24.png)
 
 dan bisa dilihat terdapat permission denied itu dikarenakan user dua tidak memiliki access write pada file yang di buat user pertama
@@ -143,7 +145,7 @@ Lalu kita masukkan perintah **chmod o+w (namafile).txt** untuk menambah permissi
 ![https://1.bp.blogspot.com/-V-dJqoQ9ykQ/YBIH-TxM8TI/AAAAAAAABzU/pTge62nKNqw4yxnPJ4gAKvxZpS57GJecQCLcBGAsYHQ/s518/Screenshot_30.png](https://1.bp.blogspot.com/-V-dJqoQ9ykQ/YBIH-TxM8TI/AAAAAAAABzU/pTge62nKNqw4yxnPJ4gAKvxZpS57GJecQCLcBGAsYHQ/s518/Screenshot_30.png)
 
 
-9. Masuk ke user kedua dengan perintah **su (user)** dan perintah **cd (namafile)** untuk masuk ke directory 
+9. Masuk ke user kedua dengan perintah **su (user)** 
 
 ![https://1.bp.blogspot.com/-lV8yrMbGPio/YBIWVEsjuZI/AAAAAAAAB2g/6tkD90ivAMA2vQH5ARA_mflYOCfCdNyOwCLcBGAsYHQ/s214/Screenshot_59.png](https://1.bp.blogspot.com/-lV8yrMbGPio/YBIWVEsjuZI/AAAAAAAAB2g/6tkD90ivAMA2vQH5ARA_mflYOCfCdNyOwCLcBGAsYHQ/s214/Screenshot_59.png)
 
@@ -180,9 +182,11 @@ CHGRP merupakan perintah untuk mengubah kepemilikan grup file
 
 ![https://1.bp.blogspot.com/-FkCGg9C0_bo/YBIIASFCkvI/AAAAAAAABz0/MqbImU4umy0X9k8v99dfVmoofVb1Sa_vACLcBGAsYHQ/s485/Screenshot_38.png](https://1.bp.blogspot.com/-FkCGg9C0_bo/YBIIASFCkvI/AAAAAAAABz0/MqbImU4umy0X9k8v99dfVmoofVb1Sa_vACLcBGAsYHQ/s485/Screenshot_38.png)
 
+![https://1.bp.blogspot.com/-Cz_WJq-Cfd8/YBIIBPPcBbI/AAAAAAAABz8/8TFBaMrv6BcOeeWjCWbPdjGicAlv5LahQCLcBGAsYHQ/s502/Screenshot_39.png](https://1.bp.blogspot.com/-Cz_WJq-Cfd8/YBIIBPPcBbI/AAAAAAAABz8/8TFBaMrv6BcOeeWjCWbPdjGicAlv5LahQCLcBGAsYHQ/s502/Screenshot_39.png)
+
 dan masukkan user ke grup menggunakan perintah **usermod -a -G (namafile) (user)**
 
-![https://1.bp.blogspot.com/-Cz_WJq-Cfd8/YBIIBPPcBbI/AAAAAAAABz8/8TFBaMrv6BcOeeWjCWbPdjGicAlv5LahQCLcBGAsYHQ/s502/Screenshot_39.png](https://1.bp.blogspot.com/-Cz_WJq-Cfd8/YBIIBPPcBbI/AAAAAAAABz8/8TFBaMrv6BcOeeWjCWbPdjGicAlv5LahQCLcBGAsYHQ/s502/Screenshot_39.png)
+![https://1.bp.blogspot.com/-thlR1vMzKhM/YBJRbftjbGI/AAAAAAAAB2s/0qpaqBbHIB8LJBDFHHfQmz6ER4jgJgdLgCLcBGAsYHQ/s488/Screenshot_60.png](https://1.bp.blogspot.com/-thlR1vMzKhM/YBJRbftjbGI/AAAAAAAAB2s/0qpaqBbHIB8LJBDFHHfQmz6ER4jgJgdLgCLcBGAsYHQ/s488/Screenshot_60.png)
 
 lalu kita cek apakah ada user tersebut di dalam grup dengan perintah **cat /etc/group**
 
@@ -209,11 +213,11 @@ bisa dilihat permission denied ini dikarenakan kita belum memberikan permission 
 
 ![https://1.bp.blogspot.com/-PohmOCLyFec/YBIIEDl3ELI/AAAAAAAAB0U/NqTAkfyKAP8DkkvNlsIVt3kqMZCRsr0xQCLcBGAsYHQ/s330/Screenshot_45.png](https://1.bp.blogspot.com/-PohmOCLyFec/YBIIEDl3ELI/AAAAAAAAB0U/NqTAkfyKAP8DkkvNlsIVt3kqMZCRsr0xQCLcBGAsYHQ/s330/Screenshot_45.png)
 
-lalu masukkan perintah ls -lah untuk melihat daftar direktori
+lalu masukkan perintah **ls -lah** untuk melihat daftar direktori
 
 ![https://1.bp.blogspot.com/-xbfUU8ewlXc/YBIIE7ZWvAI/AAAAAAAAB0g/wJH4g2oVyaICaZUFXBOIsuvnOkLYlldwwCLcBGAsYHQ/s545/Screenshot_47.png](https://1.bp.blogspot.com/-xbfUU8ewlXc/YBIIE7ZWvAI/AAAAAAAAB0g/wJH4g2oVyaICaZUFXBOIsuvnOkLYlldwwCLcBGAsYHQ/s545/Screenshot_47.png)
 
-masukkan perintah **chmod g+w (namafile)** untuk menambah permission write pada grup dan masukkan perintah ls -lah untuk melihat daftar direktori
+masukkan perintah **chmod g+w (namafile)** untuk menambah permission write pada grup dan masukkan perintah **ls -lah** untuk melihat daftar direktori
 
 ![https://1.bp.blogspot.com/-YeLcgPgj2rw/YBIIFCEbFXI/AAAAAAAAB0k/siav8OlOSnUbSpCpKdg8hj0ct6ZfqpHzwCLcBGAsYHQ/s528/Screenshot_48.png](https://1.bp.blogspot.com/-YeLcgPgj2rw/YBIIFCEbFXI/AAAAAAAAB0k/siav8OlOSnUbSpCpKdg8hj0ct6ZfqpHzwCLcBGAsYHQ/s528/Screenshot_48.png)
 
