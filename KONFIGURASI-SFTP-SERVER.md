@@ -48,7 +48,7 @@ Langkah - langkah :
 
 ![https://1.bp.blogspot.com/-xs1hXivy688/YBUCvY08z9I/AAAAAAAAB3o/fnJJFPskLAoBG-zD4YZFYr9_iQTH92KOgCLcBGAsYHQ/s577/Screenshot_14.png](https://1.bp.blogspot.com/-xs1hXivy688/YBUCvY08z9I/AAAAAAAAB3o/fnJJFPskLAoBG-zD4YZFYr9_iQTH92KOgCLcBGAsYHQ/s577/Screenshot_14.png)
 
-9. Berikan permission pada direcotry tersebut agar hanya anggota dari group itu saja yang dapat merubah dan mengoprasikan directory tersebut, berikan permission dengan perintah **chmod 775 (namafile)** 
+9. Berikan permission pada direcotry tersebut agar hanya anggota dari group itu saja yang dapat merubah dan mengoprasikan directory tersebut, berikan permission dengan perintah **chmod 775 (namafile)** dan masukkan perintah ls -lah untuk melihat daftar direktorinya
 
 ![https://1.bp.blogspot.com/-DTQclEuULC4/YBUCvY0-KTI/AAAAAAAAB3k/inrT8O6ptZ0haDi8ltcNiXook3S6BcApgCLcBGAsYHQ/s571/Screenshot_15.png](https://1.bp.blogspot.com/-DTQclEuULC4/YBUCvY0-KTI/AAAAAAAAB3k/inrT8O6ptZ0haDi8ltcNiXook3S6BcApgCLcBGAsYHQ/s571/Screenshot_15.png)
 
